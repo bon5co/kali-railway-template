@@ -2,7 +2,7 @@
 
 Deploy Kali Linux on [Railway](https://railway.app) with one click.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/template/YOUR_TEMPLATE_ID)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/kali-linux-for-security-and-debugging?referralCode=Z1xivh&utm_medium=integration&utm_source=template&utm_campaign=generic)
 
 ## What's included
 
